@@ -16,6 +16,8 @@ import sg "../../sokol/gfx"
 import sapp "../../sokol/app"
 import sglue "../../sokol/glue"
 
+filename :: "DamagedHelmet.gltf"
+
 pass_action: sg.Pass_Action
 
 init :: proc "c" () {
